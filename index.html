@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Security Web Developer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b1220;
+  --card:#111827;
+  --text:#e5e7eb;
+  --accent:#2563eb;
+  --border:#1f2937;
+}
+.light{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --text:#020617;
+  --accent:#1d4ed8;
+  --border:#e5e7eb;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Montserrat,system-ui;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+header{
+  background:#020617;
+  border-bottom:3px solid var(--accent);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+nav{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px;
+}
+
+nav strong{
+  font-size:1.3rem;
+  color:var(--accent);
+}
+
+nav a{
+  color:#cbd5f5;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:600;
+}
+
+nav a:hover{color:white;}
+
+button{
+  background:var(--accent);
+  border:none;
+  padding:7px 14px;
+  border-radius:4px;
+  cursor:pointer;
+  font-weight:700;
+  color:white;
+}
+
+.hero{
+  background:linear-gradient(rgba(2,6,23,.88),rgba(2,6,23,.88)),
+  url("https://images.unsplash.com/photo-1521791136064-7986c2920216") center/cover;
+  padding:140px 20px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:2.9rem;
+  color:white;
+}
+
+.hero p{
+  max-width:750px;
+  margin:15px auto 25px;
+  font-size:1.1rem;
+  color:#cbd5f5;
+}
+
+.cta{
+  display:inline-block;
+  margin:10px;
+}
+
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:90px 20px;
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s;
+}
+
+section.show{
+  opacity:1;
+  transform:none;
+}
+
+h2{
+  color:var(--accent);
+  margin-bottom:25px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  padding:30px;
+  border-radius:8px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.badge{
+  background:var(--accent);
+  padding:6px 12px;
+  border-radius:4px;
+  font-size:.75rem;
+  font-weight:700;
+  color:white;
+  display:inline-block;
+  margin-bottom:10px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+  text-align:center;
+}
+
+.stat{
+  font-size:2rem;
+  color:var(--accent);
+  font-weight:700;
+}
+
+form input,form textarea{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:4px;
+  border:none;
+}
+
+footer{
+  background:#020617;
+  padding:35px;
+  text-align:center;
+  font-size:.9rem;
+  color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<strong>🛡️ Your Name</strong>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<button onclick="toggleTheme()">🌓</button>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Professional Security-Industry Web Developer</h1>
+<p>
+Designing modern, professional websites for security companies,
+training providers, and service-based businesses.
+</p>
+<a class="cta"><button onclick="location.href='#contact'">Get In Touch</button></a>
+<a class="cta"><button onclick="location.href='#projects'">View Projects</button></a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+I am a student web developer focused on building clean, professional,
+and trustworthy websites for security companies and corporate clients.
+My goal is to create designs that build confidence and convert visitors
+into customers.
+</p>
+</div>
+</section>
+
+<section id="services">
+<h2>What I Build</h2>
+<div class="grid">
+<div class="card"><span class="badge">Security</span>Security company websites</div>
+<div class="card"><span class="badge">Training</span>SIA training provider websites</div>
+<div class="card"><span class="badge">Business</span>Corporate service websites</div>
+<div class="card"><span class="badge">Branding</span>Professional layouts & UI</div>
+</div>
+</section>
+
+<section>
+<h2>Why Choose Me</h2>
+<div class="stats">
+<div>
+<div class="stat">100%</div>
+<p>Custom Code</p>
+</div>
+<div>
+<div class="stat">Fast</div>
+<p>Performance Focused</p>
+</div>
+<div>
+<div class="stat">Clean</div>
+<p>Professional Design</p>
+</div>
+<div>
+<div class="stat">Secure</div>
+<p>Best Practices</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills & Tools</h2>
+<div class="grid">
+<div class="card"><span class="badge">Core</span>HTML5</div>
+<div class="card"><span class="badge">Core</span>CSS3</div>
+<div class="card"><span class="badge">Core</span>JavaScript</div>
+<div class="card"><span class="badge">Layout</span>Responsive Design</div>
+<div class="card"><span class="badge">Tools</span>Git & GitHub</div>
+<div class="card"><span class="badge">Focus</span>Security Industry</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Featured Projects</h2>
+<div class="grid">
+<div class="card">
+<span class="badge">Security</span>
+<h3>Security Guard Company Website</h3>
+<p>Corporate website for a security company offering guarding and SIA training.</p>
+</div>
+<div class="card">
+<span class="badge">Portfolio</span>
+<h3>Personal Developer Portfolio</h3>
+<p>Modern portfolio showcasing skills and professional projects.</p>
+</div>
+<div class="card">
+<span class="badge">Upcoming</span>
+<h3>Future Client Project</h3>
+<p>More professional business websites coming soon.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+<form action="mailto:your@email.com">
+<input placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button style="margin-top:15px;width:100%;">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 Your Name · Security-Focused Web Developer
+</footer>
+
+<script>
+if(localStorage.theme==="light")document.body.classList.add("light");
+function toggleTheme(){
+document.body.classList.toggle("light");
+localStorage.theme=document.body.classList.contains("light")?"light":"dark";
+}
+
+document.querySelectorAll("section").forEach(s=>{
+window.addEventListener("scroll",()=>{
+if(s.getBoundingClientRect().top<innerHeight-100)s.classList.add("show");
+});
+});
+</script>
+
+</body>
+</html>
